@@ -17,14 +17,25 @@ I might need the local compute power to do some of what I want.
 The system should look at a number of variables to determine the appropriate action.
 That action could be increasing or decreasing the security posture, which affects the power draw and the alerts sent.
 
-The system will assume a 12v power supply of sufficient amperage is available. An inexpensive buck converter can bring any ebike batteries voltage down to 12v cheap and easily. I'm installing conventional motorcycle LED turn signals on my trike and want to be able to trigger those when under alarm. 
+The system will assume a 12v power supply of sufficient amperage is available. An inexpensive buck converter can bring any ebike battery's voltage down to 12v cheap and easily. Additional buck converts would provide that various other voltages needed for Pi and sensors. I'm installing conventional motorcycle LED turn signals on my trike and want to be able to trigger those when under alarm, so I want a full 12v available. Avoiding those, it could be possible to get by with buck converter straight to 5v
 
 
 ## Form Factor
 
-The smaller, the better, but the initial prototype will be whatever it ends up being. Decisions like whether I want the touchscreen attached to the device or not etc. affect that. 
+The smaller, the better, but the initial prototype will be whatever it ends up being. Decisions like whether I want the touchscreen attached to the device or not, etc. affect that. 
 
 I'm shooting for something shoebox size or smaller for wiring everything together the first time.
+
+## Features 
+
+### GPS Navigation
+
+### GPS Tracking
+
+### Monitoring and Alerts
+
+
+
 
 ## Situational Awareness
 
@@ -39,7 +50,7 @@ There are various inputs we can look at in determining the correct security post
 * If the system determines it has been stolen for a while, it should go into a battery conservation mode.
 
 
-## Sensors
+## Sensors / Inputs
 
 * Motion sensor - improve posture when motion is detected
 * Tilt sensor - has the angle of the bicycle changed
@@ -55,7 +66,9 @@ There are various inputs we can look at in determining the correct security post
 * Bluetooth - Device sensing (and communication)
 * RFID - Cheaper "device" sensing, proximity alerts in multiple locations
 * Facial recognition - considered with bluetooth and RFID. If it doesn't "look" like me, ask for something I "know" not something I "have". If someone jacks my phone and wallet, I still want the system defenses up.
-
+* Biometric - Fingerprint scanner, "something I have" like bluetooth and RFID, but much harder to lose
+* PIN pad - override bluetooth, RFID, facial recognition with "something I know"
+* Continuity tester - run current through a cable lock to know if it gets cut
 
 ## Triggered Responses
 
