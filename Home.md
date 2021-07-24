@@ -22,17 +22,40 @@ The system will assume a 12v power supply of sufficient amperage is available. A
 
 ## Form Factor
 
+This is geared towards use on an electric trike. Space and power are both requirements, and eTrikes provide both.
+
 The smaller, the better, but the initial prototype will be whatever it ends up being. Decisions like whether I want the touchscreen attached to the device or not, etc. affect that. 
 
 I'm shooting for something shoebox size or smaller for wiring everything together the first time.
+
+### Power Draw
+
+My bike has its own dedicated solar-powered charging station and I live in a desert, so power is plentiful.
+I may make an initial decision about sustained power draw while parked that others can't.
+
 
 ## Features 
 
 ### GPS Navigation
 
+I want the same Google Maps experience as my Android phone on a much larger screen.
+
 ### GPS Tracking
 
+While moving, all my routes should be saved in the cloud with 5 second or 50foot granularity, whichever comes first.
+If there is no movement, the updates can slowly move back to every 5 minutes or so.
+The updates can be batched before sending to the cloud.
+
 ### Monitoring and Alerts
+
+The system will constantly evaluate a number of variables and determine when to send alerts. It will send monitoring and system information to the cloud every 5 minutes.
+
+The alerts may be triggered by software running on the Pi or by software processing information in the cloud.
+
+### Entertainment
+
+I currently listen to Amazon Music on my phone, played through bluetooth speakers on the bike.
+If I could drop reliance on my phone for the source, that would be a gain. I'm pretty sure there is no way to use my DRM music source.
 
 
 
