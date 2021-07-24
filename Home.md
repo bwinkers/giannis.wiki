@@ -54,7 +54,7 @@ There are various inputs we can look at in determining the correct security post
 * Voltage meter - is the battery charged, is the solar charger working
 * Bluetooth - Device sensing (and communication)
 * RFID - Cheaper "device" sensing, proximity alerts in multiple locations
-* Facial recognition - considered with bluetooth and RFID. If it doesn't "look" like me ask for something I "know" not something I "have".
+* Facial recognition - considered with bluetooth and RFID. If it doesn't "look" like me, ask for something I "know" not something I "have". If someone jacks my phone and wallet, I still want the system defenses up.
 
 
 ## Triggered Responses
