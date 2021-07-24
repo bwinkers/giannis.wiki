@@ -75,7 +75,7 @@ There are various inputs we can look at in determining the correct security post
 
 ## Sensors / Inputs
 
-* Motion sensor - improve posture when motion is detected
+* Motion sensor - improve security posture when motion is detected
 * Tilt sensor - has the angle of the bicycle changed
 * Vibration sensor - have small movements detected
 * Accelerometer - considered with tilt and vibration sensors
