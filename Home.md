@@ -6,19 +6,26 @@ Once all the features are in place, I'll look at using a 4G hat to gain access t
 
 I've looked at available tracking solutions and none offer the features I want.
 
-## Requirements
 
-1. Network connectivity needs to be abstracted. It's OK, if some features can only work on specific networks.
+## Platform
 
-## Expected Behavior
+I'm starting with the Raspberry Pi but would like to see it on an Arduino down the road for lower cost and lower power draw.
+I might need the local compute power to do some of what I want.
 
-### Situational Awareness
+The system should look at a number of variables to determine the appropriate action.
+That action could be increasing or decreasing the security posture, which affects the power draw and the alerts sent.
 
+
+## Situational Awareness
+
+The system should be aware of the current situation and act accordingly.
 There are various inputs we can look at in determining the correct security posture.
 
 * If parked in a known secure area, the system can relax to preserve battery life. 
+* If my bluetooth device is within range the system can relax the posture.
 * If the system is pretty sure the bike is being stolen, it can max out network plans. I'll take an overage on my bill over losing my bike.
 * If the system determines it has been stolen for a while, it should go into a battery conservation mode.
+
 
 ## Sensors
 
@@ -32,6 +39,7 @@ There are various inputs we can look at in determining the correct security post
 * Photo sensor - did I leave the garage light on, is someone using a flashlight
 * Temperature - Is the bike more likely in an air-conditioned building or the back of a truck in the sun
 
+
 ## Triggered Responses
 
 * Live image/video/sound streaming to cloud
@@ -44,7 +52,6 @@ There are various inputs we can look at in determining the correct security post
 * Smoke
 
 
+## Requirements
 
-## Platform
-
-I'm starting with the Raspberry Pi but would like to see it on an Arduino down the road for lower cost and lower power draw.
+1. Network connectivity needs to be abstracted. It's OK, if some features can only work on specific networks.
