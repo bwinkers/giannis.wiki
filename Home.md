@@ -1,4 +1,4 @@
-# Giannis, the best defender
+# Giannis, the ultimate defender
 
 ## Open Source smart eBike navigation, tracking and security platform
 
