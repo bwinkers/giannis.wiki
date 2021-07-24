@@ -1,4 +1,6 @@
-Welcome to the Giannis, the Open Source smart eBike and security platform!
+# Giannis, the best defender
+
+## Open Source smart eBike and security platform
 
 This wiki will provide information on how to assemble an advanced navigation, tracking and security alerts using a Raspberry Pi and 4g LTE services. The initial version should run under $200 and will work from a 4G network connection. 
 
