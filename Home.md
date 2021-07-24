@@ -24,6 +24,8 @@ The system will assume a 12v power supply of sufficient amperage is available. A
 
 The smaller, the better, but the initial prototype will be whatever it ends up being. Decisions like whether I want the touchscreen attached to the device or not etc. affect that. 
 
+I'm shooting for something shoebox size or smaller for wiring everything together the first time.
+
 ## Situational Awareness
 
 The system should be aware of the current situation and act accordingly.
