@@ -36,6 +36,28 @@ I may make an initial decision about sustained power draw while parked that othe
 
 ## Features 
 
+### Cloud Enabled
+
+The data gets uploaded ASAP so if the bike goes offline we have as much to go on as possible.
+
+The system gently notify me gently when it first senses danger. 
+It will escalate alarms as quickly as the thief is escalating their attack. 
+If it is not really an attack, it can assure that things are back to normal.
+
+Live video and audio can be immediately upon receiving an alert.
+
+Any video or audio can be tagged for easy retrieval later.
+
+The device speakers and screen can be used to directly interact with e thief.
+
+Lights and alarms can be triggered (or not) remotely. 
+Having a human involved can reduce false alerts that dull the neighbors to the alarm.
+It also allows an opportunity to go out and address the situation directly without alerting the thief.
+
+
+
+Assuming the thief hasn't removed or subverted the tracking, I want to get 
+
 ### GPS Navigation
 
 I want the same Google Maps experience as my Android phone on a much larger screen.
