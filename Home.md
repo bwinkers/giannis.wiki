@@ -55,7 +55,7 @@ The alerts may be triggered by software running on the Pi or by software process
 ### Entertainment
 
 I currently listen to Amazon Music on my phone, played through bluetooth speakers on the bike.
-If I could drop reliance on my phone for the source, that would be a gain. I'm pretty sure there is no way to use my DRM music source.
+If I could drop reliance on my phone for that, it would be a gain. I'm pretty sure there is no way to use my DRM music source.
 
 
 
@@ -92,6 +92,7 @@ There are various inputs we can look at in determining the correct security post
 * Biometric - Fingerprint scanner, "something I have" like bluetooth and RFID, but much harder to lose
 * PIN pad - override bluetooth, RFID, facial recognition with "something I know"
 * Continuity tester - run current through a cable lock to know if it gets cut
+* Moisture detector - not everything is IPX6, do I need to cover the bike
 
 ## Triggered Responses
 
