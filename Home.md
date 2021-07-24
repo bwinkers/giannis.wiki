@@ -17,6 +17,12 @@ I might need the local compute power to do some of what I want.
 The system should look at a number of variables to determine the appropriate action.
 That action could be increasing or decreasing the security posture, which affects the power draw and the alerts sent.
 
+The system will assume a 12v power supply of sufficient amperage is available. An inexpensive buck converter can bring any ebike batteries voltage down to 12v cheap and easily. I'm installing conventional motorcycle LED turn signals on my trike and want to be able to trigger those when under alarm. 
+
+
+## Form Factor
+
+The smaller, the better, but the initial prototype will be whatever it ends up being. Decisions like whether I want the touchscreen attached to the device or not etc. affect that. 
 
 ## Situational Awareness
 
