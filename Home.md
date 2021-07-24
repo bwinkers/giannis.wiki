@@ -24,7 +24,7 @@ The system should be aware of the current situation and act accordingly.
 There are various inputs we can look at in determining the correct security posture.
 
 * If parked in a known secure area, the system can relax to preserve battery life. 
-* If my bluetooth device is within range the system can relax the posture.
+* If my bluetooth device is within range, the system can relax the posture.
 * If the system is pretty sure the bike is being stolen, it can max out network plans. I'll take an overage on my bill over losing my bike.
 * If the system determines it has been stolen for a while, it should go into a battery conservation mode.
 
