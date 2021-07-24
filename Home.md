@@ -33,6 +33,8 @@ There are various inputs we can look at in determining the correct security post
 
 * If parked in a known secure area, the system can relax to preserve battery life. 
 * If my bluetooth device is within range, the system can relax the posture.
+* If my bluetooth device is within range, and I've greeted the system it can't stop alerting.
+* As soon as bluetooth goes out of range, the system should go back into alert mode.
 * If the system is pretty sure the bike is being stolen, it can max out network plans. I'll take an overage on my bill over losing my bike.
 * If the system determines it has been stolen for a while, it should go into a battery conservation mode.
 
@@ -42,12 +44,17 @@ There are various inputs we can look at in determining the correct security post
 * Motion sensor - improve posture when motion is detected
 * Tilt sensor - has the angle of the bicycle changed
 * Vibration sensor - have small movements detected
+* Accelerometer - considered with tilt and vibration sensors
 * Flame/smoke detection - did my battery catch fire
 * GPS - where exactly is the bike
 * Camera - 360 degree view of what is around the bike, live-streamed video
 * Microphone - what are the thieves saying, do I hear an angle grinder
 * Photo sensor - did I leave the garage light on, is someone using a flashlight
-* Temperature - Is the bike more likely in an air-conditioned building or the back of a truck in the sun
+* Temperature - is the bike more likely in an air-conditioned building or the back of a truck in the sun
+* Voltage meter - is the battery charged, is the solar charger working
+* Bluetooth - Device sensing (and communication)
+* RFID - Cheaper "device" sensing, proximity alerts in multiple locations
+* Facial recognition - considered with bluetooth and RFID. If it doesn't "look" like me ask for something I "know" not something I "have".
 
 
 ## Triggered Responses
