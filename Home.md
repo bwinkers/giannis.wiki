@@ -4,7 +4,7 @@
 
 This wiki will provide information on how to assemble an advanced navigation, tracking and security alerts using a Raspberry Pi and 4g LTE services. The initial version should run under $200 and will work from a 4G network connection. 
 
-Once all the features are in place, I'll look at using a 4G hat to gain access to more features. There's a lot to decide there, do I want Cat 1, Cat 4, Cat M1, etc. That decision isn't just based on "what would work best". It's driven largely by what existing hardware offerings can do and what the 4g providers offer. For example, Cat M1 sounds great, but the Verizon plan limits GPS updates to 60 per month. If some thief is riding my bike, I want GPS updates every 60 seconds, or sooner.
+Once all the features are in place, I'll look at using a 4G [hat](https://www.raspberrypi.org/blog/introducing-raspberry-pi-hats/) to gain access to all 4G LTE phone and network features. There's a lot to decide there, do I want Cat 1, Cat 4, Cat M1, etc. That decision isn't just based on "what would work best". It's driven largely by what existing hardware offerings can do and what the 4g providers offer. For example, Cat M1 sounds great, but the Verizon plan limits GPS updates to 60 per month. If some thief is riding my bike, I want GPS updates every 60 seconds, or sooner.
 
 I've looked at available tracking solutions and none offer the features I want.
 
